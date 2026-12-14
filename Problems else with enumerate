@@ -1,0 +1,8 @@
+# for-else with enumerate()
+
+words = ["cat", "dog", "cow"]
+
+for index, word in enumerate(words, start=1):
+    print(f"{index}. {word}")
+else:
+    print("Finished listing all words")
